@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "my new task",
+    "description": "this is the new one",
+    "status": "pending"
+  },
+  {
+    "id": 2,
+    "title": "my new task 2",
+    "description": "this is the new two",
+    "status": "completed"
+  },
+  {
+    "id": 3,
+    "title": "my new task 3",
+    "description": "this is the new three",
+    "status": "pending"
+  },
+  {
+    "id": 4,
+    "title": "my new task 4",
+    "description": "this is the new four",
+    "status": "pending"
+  },
+  {
+    "id": 5,
+    "title": "my new task 5",
+    "description": "this is the new five",
+    "status": "pending"
+  },
+  {
+    "id": 6,
+    "title": "my new task 6",
+    "description": "this is the new five",
+    "status": "pending"
+  }
+]
